@@ -6,13 +6,13 @@
 ![made-with-Jupyter](https://img.shields.io/badge/Made%20with-Jupyter-orange)
 ![Educational](https://img.shields.io/badge/Purpose-Educational-green)
 ![RL Algorithms](https://img.shields.io/badge/RL%20Algorithms-18-brightgreen)
-![Language](https://img.shields.io/github/languages/top/fareedkhan-dev/all-rl-algorithms)
-![Maintained](https://img.shields.io/maintenance/yes/2025)
-![Last Commit](https://img.shields.io/github/last-commit/fareedkhan-dev/all-rl-algorithms)
-![Size](https://img.shields.io/github/repo-size/fareedkhan-dev/all-rl-algorithms)
-[![contributions welcome](https://img.shields.io/static/v1.svg?label=Contributions&message=Welcome&color=0059b3&style=flat-square)](https://github.com/fareedkhan-dev/all-rl-algorithms)
-![License](https://img.shields.io/github/license/fareedkhan-dev/all-rl-algorithms)
-![Stars](https://img.shields.io/github/stars/fareedkhan-dev/all-rl-algorithms?style=social)
+![Language](https://img.shields.io/github/languages/top/apple-star18/rl-algorithms)
+![Maintained](https://img.shields.io/maintenance/yes/2026)
+![Last Commit](https://img.shields.io/github/last-commit/apple-star18/rl-algorithms)
+![Size](https://img.shields.io/github/repo-size/apple-star18/rl-algorithms)
+[![contributions welcome](https://img.shields.io/static/v1.svg?label=Contributions&message=Welcome&color=0059b3&style=flat-square)](https://github.com/apple-star18/rl-algorithms)
+![License](https://img.shields.io/github/license/apple-star18/rl-algorithms)
+![Stars](https://img.shields.io/github/stars/apple-star18/rl-algorithms?style=social)
 
 </div>
 
@@ -92,8 +92,8 @@ Follow these steps to get started:
 1. **Clone the repository:**  
 
    ```bash
-   git clone https://github.com/fareedkhan-dev/all-rl-algorithms.git
-   cd all-rl-algorithms
+   git clone https://github.com/apple-star18/rl-algorithms.git
+   cd rl-algorithms
    ```
 
 2.  **Create a virtual environment (using uv):**
@@ -170,4 +170,4 @@ Contributions are welcome! Here's how you can help:
 
 ## Contributor Wall of Fame
 
-[![Contributors](https://contrib.rocks/image?repo=FareedKhan-dev/all-rl-algorithms)](https://github.com/FareedKhan-dev/all-rl-algorithms/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=apple-star18/rl-algorithms)](https://github.com/apple-star18/rl-algorithms/graphs/contributors)
